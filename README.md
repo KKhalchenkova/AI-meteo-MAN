@@ -109,7 +109,11 @@ python 4_ml_local_refinement/train_local_refinement.py --input Odesa_17_21_ERA5.
 - Виміри метеостанцій: [Meteostat](https://meteostat.net)
 - ERA5 (Hersbach et al., 2020) через [Open-Meteo](https://open-meteo.com/)
 - Оперативні прогнози для сайту: [Weather data by Open-Meteo.com](https://open-meteo.com/)
+## Авторство
 
+Автор проєкту та програмного коду: Кіра Халченкова (Білоцерківське територіальне відділення МАН України, 2026).
+
+Скрипти створено за допомогою ШІ-асистента Claude (Anthropic) за моїми завданнями та під моїм керівництвом. Постановку задач, вибір методів, перевірку роботи програм і використання їх у дослідженні виконано мною.
 ## Ліцензія
 
 MIT, див. файл `LICENSE`.
