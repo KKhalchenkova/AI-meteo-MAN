@@ -1,0 +1,16 @@
+# Бібліотеки Python, потрібні для скриптів репозиторію
+# Встановлення:  pip install -r requirements.txt
+numpy
+pandas
+requests
+eccodes            # читання GRIB-файлів (прогнози ШІ-моделей, GFS, IFS)
+meteostat<2        # виміри метеостанцій (версія 1.x)
+openpyxl           # читання й запис Excel
+xlsxwriter         # Excel-файли з діаграмами
+matplotlib         # рисунки
+openmeteo-requests # прогнози глобальних моделей для сайту
+requests-cache
+retry-requests
+# для машинного навчання (версія для процесора):
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
